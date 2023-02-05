@@ -5,6 +5,7 @@
 * Attendees: 	
 1. Jessica Beauchemin 40188873
 1. Philip Frattolillo 40192245
+1. Denis Oh 40108580
 1. Altamash Sheikh 40212568
 1. Qian Yi Wang 40211303
 1. Samuel Wong 40209013 
