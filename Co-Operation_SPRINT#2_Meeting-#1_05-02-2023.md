@@ -2,8 +2,7 @@
 * Location: 	Discord VC 
 * Date: 	05-02-2023 
 * Time: 	1300-1415 
-* Attendees: 	
-1. Jessica Beauchemin 40188873
+* Attendees: 	1. Jessica Beauchemin 40188873
 1. Philip Frattolillo 40192245
 1. Altamash Sheikh 40212568
 1. Qian Yi Wang 40211303
