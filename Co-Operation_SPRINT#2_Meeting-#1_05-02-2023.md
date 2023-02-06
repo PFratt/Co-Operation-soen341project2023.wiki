@@ -3,12 +3,12 @@
 * Date: 	05-02-2023 
 * Time: 	1300-1415 
 * Attendees: 	
-1. Jessica Beauchemin 40188873
-1. Philip Frattolillo 40192245
-1. Denis Oh 40108580
-1. Altamash Sheikh 40212568
-1. Qian Yi Wang 40211303
-1. Samuel Wong 40209013 
+> 1. Jessica Beauchemin 40188873
+> 1. Philip Frattolillo 40192245
+> 1. Denis Oh 40108580
+> 1. Altamash Sheikh 40212568
+> 1. Qian Yi Wang 40211303
+> 1. Samuel Wong 40209013 
 ## Agenda Items 
 1.	Discussed database schema (task #14) – JSON. 
 2.	Discussed design API (task #19).
