@@ -20,6 +20,7 @@
 >> 1. User story 6: decreased from 4 to 3 story points - API needed for job list (2 pts) and job application requires a clickable job component (1 pt).
 ## Action Items
 > 1. Frontend: need to set up tests for React using Selenium.
+## Next Meeting - 18-02-2023 at 1100
 ## Minutes Submitted by
 Jessica Beauchemin
 ## Minutes Approved by
