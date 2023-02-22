@@ -24,6 +24,6 @@
 ## Minutes Submitted by
 Jessica Beauchemin
 ## Minutes Approved by
-Philip Frattolillo
-Samuel Wong
-Qian Yi Wang
+- Philip Frattolillo
+- Samuel Wong
+- Qian Yi Wang
