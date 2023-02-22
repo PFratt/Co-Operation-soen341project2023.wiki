@@ -28,3 +28,4 @@
 ## Minutes Submitted by
 Jessica Beauchemin
 ## Minutes Approved by
+- Samuel Wong
