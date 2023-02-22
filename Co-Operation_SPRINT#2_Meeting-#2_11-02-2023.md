@@ -25,4 +25,5 @@
 Jessica Beauchemin
 ## Minutes Approved by
 Philip Frattolillo
+Samuel Wong
 Qian Yi Wang
