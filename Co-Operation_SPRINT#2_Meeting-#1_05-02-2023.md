@@ -30,5 +30,5 @@ Main topics: testing infrastructure – Travis CI.
 Jessica Beauchemin
 ## Minutes Approved by
 Qian Yi Wang
-
+Samuel Wong
 Denis Oh
