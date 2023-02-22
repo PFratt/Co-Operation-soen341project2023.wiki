@@ -30,3 +30,4 @@ Jessica Beauchemin
 ## Minutes Approved by
 - Samuel Wong
 - Qian Yi Wang
+- Denis Oh
