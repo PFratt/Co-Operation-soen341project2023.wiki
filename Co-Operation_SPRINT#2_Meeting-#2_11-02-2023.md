@@ -27,3 +27,4 @@ Jessica Beauchemin
 - Philip Frattolillo
 - Samuel Wong
 - Qian Yi Wang
+- Denis Oh
