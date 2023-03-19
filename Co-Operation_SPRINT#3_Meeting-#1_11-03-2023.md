@@ -20,7 +20,7 @@
 > 1. All: use rest-api calls to access database (stop using local data) - including sprint 2 tasks.
 > 1. Philip: Unit Tests - perform a few for each pages to ensure all JS files work properly.
 ## Next Meeting
-18-03-2023 at 1100
+19-03-2023 at 1100
 ## Minutes Submitted by
 Jessica Beauchemin
 ## Minutes Approved by
