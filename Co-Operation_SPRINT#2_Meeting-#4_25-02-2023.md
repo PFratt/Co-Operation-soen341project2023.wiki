@@ -35,5 +35,6 @@
 ## Minutes Submitted by
 Jessica Beauchemin
 ## Minutes Approved by
-Philip Frattolillo
+- Philip Frattolillo
 - Samuel Wong
+- Altamash Sheikh
