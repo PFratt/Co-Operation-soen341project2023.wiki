@@ -19,3 +19,4 @@
 ## Minutes Submitted by
 Jessica Beauchemin
 ## Minutes Approved by
+- Qian Yi Wang
