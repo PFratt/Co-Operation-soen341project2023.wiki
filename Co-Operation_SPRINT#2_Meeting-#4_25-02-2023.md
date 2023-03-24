@@ -38,3 +38,4 @@ Jessica Beauchemin
 - Philip Frattolillo
 - Samuel Wong
 - Altamash Sheikh
+- Qian Yi Wang
