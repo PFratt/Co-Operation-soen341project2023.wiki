@@ -15,7 +15,7 @@
 > 1. Navigation bar: will display the type of user and our team name.
 > 1. Efforts for this week are to finish implementing Admin and the remaining features.
 ## Action Items
-> 1. Sam will work on the report; mainly velocity and a list of user stores and non-story tasks for each iteration, and architecture and design.
+> 1. Samuel will work on the report; mainly velocity and a list of user stores and non-story tasks for each iteration, and architecture and design.
 > 1. The rest of the team will focus on the implementation.
 ## Next Meeting
 08-04-2023 at 1100
