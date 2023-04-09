@@ -1,7 +1,7 @@
 # Sprint 4 Meeting 3 Minutes
 * Location: Discord VC
 * Date: 02-04-2023
-* Time: 1600-
+* Time: 1600-1630
 * Attendees:
 > * Jessica Beauchemin #40188873
 > * Philip Frattolillo #40192245
