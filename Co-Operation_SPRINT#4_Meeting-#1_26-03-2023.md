@@ -22,4 +22,5 @@
 Jessica Beauchemin
 ## Minutes Approved by
 Philip Frattolillo
+
 Denis Oh
