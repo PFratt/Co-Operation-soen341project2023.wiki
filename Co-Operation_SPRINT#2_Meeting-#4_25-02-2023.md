@@ -39,3 +39,4 @@ Jessica Beauchemin
 - Samuel Wong
 - Altamash Sheikh
 - Qian Yi Wang
+- Denis Oh
